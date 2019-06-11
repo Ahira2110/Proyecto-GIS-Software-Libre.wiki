@@ -6,4 +6,8 @@ debido a que posee tutoriales
 que posee Latitud, longitud, nombre, id.
 Novedades hasta Martes 11:
 3) buscar ejemplo que carpture latitud y longitud de un click del ratón para guardarlo en un archivo .csv
+
 Novedades hasta Martes 11:
+
+3) El tema se puede ver en la siguiente dirección:
+http://docs.geotools.org/stable/userguide/unsupported/swing/jmappane.html
