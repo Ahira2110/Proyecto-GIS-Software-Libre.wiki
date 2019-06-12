@@ -11,3 +11,5 @@ Novedades hasta Martes 11:
 
 3) El tema se puede ver en la siguiente dirección:
 http://docs.geotools.org/stable/userguide/unsupported/swing/jmappane.html
+
+4)Se a actualizado el repositorio con el primer codigo. Cabe destacar que estoy sobrescribiendo el código proporcionado en los tutoriales disponibles en la plataforma de geotools. Leer el archivo Leerme.txt subido al repositorio
