@@ -12,4 +12,11 @@ Novedades hasta Martes 11:
 3) El tema se puede ver en la siguiente dirección:
 http://docs.geotools.org/stable/userguide/unsupported/swing/jmappane.html
 
+Novedades hasta miercoles 12:
+
+2)el ejemplo esta implementado en la clase "Csv2Shape" del paquete "geotools.quickstart.tutorial"
 4)Se a actualizado el repositorio con el primer codigo. Cabe destacar que estoy sobrescribiendo el código proporcionado en los tutoriales disponibles en la plataforma de geotools. Leer el archivo Leerme.txt subido al repositorio
+5)Para la proxima actualizacion se intentara agregar mas comentarios para el entendimiento de los procedimientos aplicados en cada clase para el mayor entendimiento de todos.
+6)Se intentara agregar, al momento de seleccionar un lugar en el mapa, un boton que nos pregunte si estamos seguros de guardar el punto para luego agregar el nombre que el usuario desee con el que quiera guardar las coordenadas
+
+ 
