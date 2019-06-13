@@ -21,5 +21,6 @@ Novedades hasta miercoles 12:
 
 Novedades hasta jueves 17:
 
-De la siguiente dirección se pueden descargar archivos .shp, capas SIG de la República Argentina.
+El Instituto Geográfico Nacional, cuya página web es la siguiente: http://www.ign.gob.ar, permite la descarga de capas SIG de la República Argentina.
+De la siguiente dirección se pueden descargar archivos .shp.
 http://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/CapasSIG
