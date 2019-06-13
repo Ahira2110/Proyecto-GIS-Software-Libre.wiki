@@ -19,4 +19,7 @@ Novedades hasta miercoles 12:
 5)Para la proxima actualizacion se intentara agregar mas comentarios para el entendimiento de los procedimientos aplicados en cada clase para el mayor entendimiento de todos.
 6)Se intentara agregar, al momento de seleccionar un lugar en el mapa, un boton que nos pregunte si estamos seguros de guardar el punto para luego agregar el nombre que el usuario desee con el que quiera guardar las coordenadas
 
- 
+Novedades hasta jueves 17:
+
+De la siguiente dirección se pueden descargar archivos .shp, capas SIG de la República Argentina.
+http://www.ign.gob.ar/NuestrasActividades/InformacionGeoespacial/CapasSIG
